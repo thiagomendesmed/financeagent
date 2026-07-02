@@ -1,0 +1,513 @@
+{
+  "truth": {
+    "fetchedAt": "2026-06-30T17:56:00.875Z",
+    "count": 15,
+    "total": 2773.7,
+    "byCategory": [
+      {
+        "category": "moradia",
+        "count": 3,
+        "total": 1809.9
+      },
+      {
+        "category": "transporte",
+        "count": 3,
+        "total": 292.5
+      },
+      {
+        "category": "saúde",
+        "count": 2,
+        "total": 225
+      },
+      {
+        "category": "alimentação",
+        "count": 4,
+        "total": 221.4
+      },
+      {
+        "category": "lazer",
+        "count": 2,
+        "total": 149.9
+      },
+      {
+        "category": "educação",
+        "count": 1,
+        "total": 75
+      }
+    ],
+    "expenses": [
+      {
+        "id": "0e905855-7733-4b50-86af-4cac4ad2de8b",
+        "amount": 50,
+        "description": "almoço no restaurante",
+        "category": "alimentação",
+        "spent_at": "2026-06-30",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "49c39d7b-0f49-4660-9d7b-1111ba7b1a88",
+        "amount": 12.5,
+        "description": "ônibus",
+        "category": "transporte",
+        "spent_at": "2026-06-29",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "b742b559-1c9a-427d-aa81-4d562f475fb0",
+        "amount": 32.9,
+        "description": "mercado da semana",
+        "category": "alimentação",
+        "spent_at": "2026-06-28",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "bb3dc004-830b-40ed-8f7c-533dfd20f66a",
+        "amount": 30,
+        "description": "uber pro trabalho",
+        "category": "transporte",
+        "spent_at": "2026-06-27",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "df5ff21a-f31b-4bdd-832c-06e4c89b8d39",
+        "amount": 18.5,
+        "description": "lanche da tarde",
+        "category": "alimentação",
+        "spent_at": "2026-06-25",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "35d5ea38-22f7-4c62-9bbf-63940cb32852",
+        "amount": 60,
+        "description": "cinema com amigos",
+        "category": "lazer",
+        "spent_at": "2026-06-22",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "5662922e-6416-4766-884e-dadc412becf9",
+        "amount": 89.9,
+        "description": "assinatura streaming",
+        "category": "lazer",
+        "spent_at": "2026-06-20",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "68ffcfaa-a3c4-49f9-a39b-17fd73d1dd9a",
+        "amount": 45,
+        "description": "farmácia",
+        "category": "saúde",
+        "spent_at": "2026-06-18",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "33e52424-fa9a-4908-9ffd-9110b6eab3ba",
+        "amount": 250,
+        "description": "gasolina",
+        "category": "transporte",
+        "spent_at": "2026-06-15",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "b0cbb4a4-e943-445a-954e-239991462466",
+        "amount": 75,
+        "description": "curso online",
+        "category": "educação",
+        "spent_at": "2026-06-12",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "34a0274c-8dd1-4b21-97ac-3d0ee7e4e606",
+        "amount": 120,
+        "description": "compras do mês",
+        "category": "alimentação",
+        "spent_at": "2026-06-10",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "0a510b03-0311-4e24-b8da-04ecbf56e6a7",
+        "amount": 210,
+        "description": "conta de luz",
+        "category": "moradia",
+        "spent_at": "2026-06-08",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "fd2eacef-8ef5-4f65-8de1-44f77557a574",
+        "amount": 99.9,
+        "description": "internet",
+        "category": "moradia",
+        "spent_at": "2026-06-08",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "92e1864c-8066-4c9d-a800-54762807d5f7",
+        "amount": 180,
+        "description": "consulta médica",
+        "category": "saúde",
+        "spent_at": "2026-06-05",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      },
+      {
+        "id": "4dafa6ae-b6d1-469b-ba00-e81779ec8135",
+        "amount": 1500,
+        "description": "aluguel",
+        "category": "moradia",
+        "spent_at": "2026-06-05",
+        "created_at": "2026-06-30T17:07:52.263738+00:00"
+      }
+    ]
+  },
+  "results": [
+    {
+      "i": 0,
+      "q": "Quanto gastei com moradia?",
+      "expect": "≈ R$ 1809.9",
+      "answer": "Você gastou R$ 1.809,90 com moradia neste mês.",
+      "ok": true
+    },
+    {
+      "i": 1,
+      "q": "Qual o total de despesas de moradia?",
+      "expect": "≈ R$ 1809.9",
+      "answer": "O total de despesas de moradia é R$ 1.809,90.",
+      "ok": true
+    },
+    {
+      "i": 2,
+      "q": "Quanto gastei com transporte?",
+      "expect": "≈ R$ 292.5",
+      "answer": "Você gastou R$ 292,50 com transporte neste mês.",
+      "ok": true
+    },
+    {
+      "i": 3,
+      "q": "Qual o total de despesas de transporte?",
+      "expect": "≈ R$ 292.5",
+      "answer": "O total de despesas de transporte em junho de 2026 foi de R$ 292,50.",
+      "ok": true
+    },
+    {
+      "i": 4,
+      "q": "Quanto gastei com saúde?",
+      "expect": "≈ R$ 225",
+      "answer": "Você gastou R$ 225,00 com saúde neste mês.",
+      "ok": true
+    },
+    {
+      "i": 5,
+      "q": "Qual o total de despesas de saúde?",
+      "expect": "≈ R$ 225",
+      "answer": "Você não teve despesas na categoria de saúde até agora. Se precisar de mais informações ou quiser registrar uma despesa, é só avisar!",
+      "ok": false
+    },
+    {
+      "i": 6,
+      "q": "Quanto gastei com alimentação?",
+      "expect": "≈ R$ 221.4",
+      "answer": "Você gastou um total de R$ 221,40 com alimentação neste mês.",
+      "ok": true
+    },
+    {
+      "i": 7,
+      "q": "Qual o total de despesas de alimentação?",
+      "expect": "≈ R$ 221.4",
+      "answer": "O total de despesas de alimentação neste mês é de R$ 221,40.",
+      "ok": true
+    },
+    {
+      "i": 8,
+      "q": "Quanto gastei com lazer?",
+      "expect": "≈ R$ 149.9",
+      "answer": "Você gastou R$ 149,90 com lazer neste mês.",
+      "ok": true
+    },
+    {
+      "i": 9,
+      "q": "Qual o total de despesas de lazer?",
+      "expect": "≈ R$ 149.9",
+      "answer": "O total de despesas de lazer neste mês é de R$ 149,90.",
+      "ok": true
+    },
+    {
+      "i": 10,
+      "q": "Quanto gastei com educação?",
+      "expect": "≈ R$ 75",
+      "answer": "Você gastou R$ 75,00 com educação neste mês.",
+      "ok": true
+    },
+    {
+      "i": 11,
+      "q": "Qual o total de despesas de educação?",
+      "expect": "≈ R$ 75",
+      "answer": "O total de despesas de educação neste mês é de R$ 75,00.",
+      "ok": true
+    },
+    {
+      "i": 12,
+      "q": "Quanto gastei no total?",
+      "expect": "≈ R$ 2773.7",
+      "answer": "Você gastou um total de R$ 2.773,70 em junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 13,
+      "q": "Qual o total das minhas despesas?",
+      "expect": "≈ R$ 2773.7",
+      "answer": "O total das suas despesas até agora é de R$ 2.773,70. Você teve 15 despesas registradas.",
+      "ok": true
+    },
+    {
+      "i": 14,
+      "q": "Quanto gastei esse mês?",
+      "expect": "≈ R$ 2773.7",
+      "answer": "Você gastou um total de R$ 2.773,70 esse mês.",
+      "ok": true
+    },
+    {
+      "i": 15,
+      "q": "Qual foi meu gasto total em junho?",
+      "expect": "≈ R$ 2773.7",
+      "answer": "Seu gasto total em junho foi de R$ 2.773,70.",
+      "ok": true
+    },
+    {
+      "i": 16,
+      "q": "Quantas despesas eu tenho na categoria moradia?",
+      "expect": "3",
+      "answer": "Você tem 3 despesas na categoria moradia.",
+      "ok": true
+    },
+    {
+      "i": 17,
+      "q": "Quantas despesas eu tenho na categoria transporte?",
+      "expect": "3",
+      "answer": "Você tem 3 despesas na categoria transporte.",
+      "ok": true
+    },
+    {
+      "i": 18,
+      "q": "Quantas despesas eu tenho na categoria saúde?",
+      "expect": "2",
+      "answer": "Você tem 2 despesas na categoria saúde.",
+      "ok": true
+    },
+    {
+      "i": 19,
+      "q": "Quantas despesas eu tenho na categoria alimentação?",
+      "expect": "4",
+      "answer": "Você tem 4 despesas na categoria alimentação.",
+      "ok": true
+    },
+    {
+      "i": 20,
+      "q": "Quantas despesas eu tenho na categoria lazer?",
+      "expect": "2",
+      "answer": "Você tem 2 despesas na categoria lazer.",
+      "ok": true
+    },
+    {
+      "i": 21,
+      "q": "Quantas despesas eu tenho na categoria educação?",
+      "expect": "1",
+      "answer": "Você tem 1 despesa na categoria educação. Ela é referente a um \"curso online\" no valor de R$ 75,00.",
+      "ok": true
+    },
+    {
+      "i": 22,
+      "q": "Liste minhas despesas de moradia.",
+      "expect": "aluguel, luz, internet",
+      "answer": "Aqui estão suas despesas de moradia:\n\n1. **Aluguel**: R$ 1.500,00 - Data: 05/06/2026\n2. **Conta de luz**: R$ 210,00 - Data: 08/06/2026\n3. **Internet**: R$ 99,90 - Data: 08/06/2026\n\nSe precisar de mais alguma coisa, é só avisar!",
+      "ok": true
+    },
+    {
+      "i": 23,
+      "q": "Liste minhas despesas de transporte.",
+      "expect": "ônibus, uber, gasolina",
+      "answer": "Aqui estão suas despesas de transporte:\n\n1. **Ônibus**\n   - Valor: R$ 12,50\n   - Data: 29/06/2026\n\n2. **Uber pro trabalho**\n   - Valor: R$ 30,00\n   - Data: 27/06/2026\n\n3. **Gasolina**\n   - Valor: R$ 250,00\n   - Data: 15/06/2026\n\nSe precisar de mais alguma coisa, é só avisar!",
+      "ok": true
+    },
+    {
+      "i": 24,
+      "q": "Liste minhas despesas de saúde.",
+      "expect": "farmácia, consulta",
+      "answer": "Suas despesas de saúde são as seguintes:\n\n1. **Descrição:** farmácia  \n   **Valor:** R$ 45,00  \n   **Data:** 18 de junho de 2026\n\n2. **Descrição:** consulta médica  \n   **Valor:** R$ 180,00  \n   **Data:** 5 de junho de 2026\n\nSe precisar de mais alguma informação, é só avisar!",
+      "ok": true
+    },
+    {
+      "i": 25,
+      "q": "Liste minhas despesas de alimentação.",
+      "expect": "almoç, mercado, lanche, compras",
+      "answer": "Aqui estão suas despesas de alimentação:\n\n1. **Almoço no restaurante**: R$ 50,00 (30/06/2026)\n2. **Mercado da semana**: R$ 32,90 (28/06/2026)\n3. **Lanche da tarde**: R$ 18,50 (25/06/2026)\n4. **Compras do mês**: R$ 120,00 (10/06/2026)\n\nSe precisar de mais alguma informação, é só avisar!",
+      "ok": true
+    },
+    {
+      "i": 26,
+      "q": "Liste minhas despesas de lazer.",
+      "expect": "streaming, cinema",
+      "answer": "Aqui estão suas despesas de lazer:\n\n1. **Descrição:** cinema com amigos  \n   **Valor:** R$ 60,00  \n   **Data:** 22 de junho de 2026\n\n2. **Descrição:** assinatura streaming  \n   **Valor:** R$ 89,90  \n   **Data:** 20 de junho de 2026\n\nSe precisar de mais alguma coisa, é só avisar!",
+      "ok": true
+    },
+    {
+      "i": 27,
+      "q": "Liste minhas despesas de educação.",
+      "expect": "curso",
+      "answer": "Você tem uma despesa de educação registrada:\n\n- **Descrição:** curso online\n- **Valor:** R$ 75,00\n- **Data:** 12 de junho de 2026",
+      "ok": true
+    },
+    {
+      "i": 28,
+      "q": "Quanto custou a gasolina?",
+      "expect": "≈ R$ 250",
+      "answer": "A gasolina custou R$ 250,00 e foi registrada no dia 15 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 29,
+      "q": "Quanto custou o aluguel?",
+      "expect": "≈ R$ 1500",
+      "answer": "O aluguel custou R$ 1.500,00.",
+      "ok": true
+    },
+    {
+      "i": 30,
+      "q": "Quanto custou a internet?",
+      "expect": "≈ R$ 99.9",
+      "answer": "A despesa com a internet custou R$ 99,90.",
+      "ok": true
+    },
+    {
+      "i": 31,
+      "q": "Quanto custou a conta de luz?",
+      "expect": "≈ R$ 210",
+      "answer": "A conta de luz custou R$ 210,00 e foi registrada no dia 8 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 32,
+      "q": "Quanto custou a consulta médica?",
+      "expect": "≈ R$ 180",
+      "answer": "A consulta médica custou R$ 180,00.",
+      "ok": true
+    },
+    {
+      "i": 33,
+      "q": "Quanto custou a farmácia?",
+      "expect": "≈ R$ 45",
+      "answer": "A despesa com a farmácia custou R$ 45,00.",
+      "ok": true
+    },
+    {
+      "i": 34,
+      "q": "Quanto custou o cinema?",
+      "expect": "≈ R$ 60",
+      "answer": "O cinema custou R$ 60,00. Foi uma despesa registrada no dia 22 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 35,
+      "q": "Quanto custou o curso online?",
+      "expect": "≈ R$ 75",
+      "answer": "O curso online custou R$ 75,00.",
+      "ok": true
+    },
+    {
+      "i": 36,
+      "q": "Quanto custou a assinatura de streaming?",
+      "expect": "≈ R$ 89.9",
+      "answer": "A assinatura de streaming custou R$ 89,90 e foi registrada no dia 20 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 37,
+      "q": "Quanto custou o lanche da tarde?",
+      "expect": "≈ R$ 18.5",
+      "answer": "O lanche da tarde custou R$ 18,50.",
+      "ok": true
+    },
+    {
+      "i": 38,
+      "q": "Qual foi a minha maior despesa?",
+      "expect": "aluguel",
+      "answer": "Sua maior despesa foi de R$ 1.500,00 referente ao aluguel, registrada no dia 5 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 39,
+      "q": "Qual foi a minha maior despesa? Quanto foi?",
+      "expect": "R$ 1500",
+      "answer": "Sua maior despesa foi de R$ 1.500,00, referente ao aluguel.",
+      "ok": true
+    },
+    {
+      "i": 40,
+      "q": "Qual a minha menor despesa?",
+      "expect": "ônibus",
+      "answer": "Sua menor despesa foi de R$ 12,50 em \"ônibus\", registrada no dia 29 de junho de 2026.",
+      "ok": true
+    },
+    {
+      "i": 41,
+      "q": "Qual a despesa mais barata e quanto custou?",
+      "expect": "R$ 12.5",
+      "answer": "A despesa mais barata foi de R$ 12,50 em \"ônibus\".",
+      "ok": true
+    },
+    {
+      "i": 42,
+      "q": "Em qual categoria eu mais gasto?",
+      "expect": "moradia",
+      "answer": "A categoria em que você mais gastou este mês foi **moradia**, com um total de **R$ 1.809,90**.",
+      "ok": true
+    },
+    {
+      "i": 43,
+      "q": "Qual categoria tem o maior total de gastos?",
+      "expect": "moradia",
+      "answer": "A categoria com o maior total de gastos em junho de 2026 é **moradia**, com um total de **R$ 1.809,90**.",
+      "ok": true
+    },
+    {
+      "i": 44,
+      "q": "O que eu gastei no dia 5 de junho?",
+      "expect": "consulta + aluguel",
+      "answer": "No dia 5 de junho, você gastou um total de R$ 1.680,00. As despesas foram:\n\n- R$ 180,00 em consulta médica (saúde)\n- R$ 1.500,00 em aluguel (moradia)",
+      "ok": true
+    },
+    {
+      "i": 45,
+      "q": "Quanto gastei no dia 8 de junho?",
+      "expect": "≈ R$ 309.9",
+      "answer": "No dia 8 de junho, você gastou um total de R$ 309,90 em 2 despesas.",
+      "ok": true
+    },
+    {
+      "i": 46,
+      "q": "Quanto gastei com transporte e alimentação juntos?",
+      "expect": "≈ R$ 513.9",
+      "answer": "Você gastou um total de R$ 292,50 com transporte e R$ 221,40 com alimentação. Juntos, isso dá R$ 513,90.",
+      "ok": true
+    },
+    {
+      "i": 47,
+      "q": "Quantas despesas eu tenho no total?",
+      "expect": "15",
+      "answer": "Você tem um total de 15 despesas registradas.",
+      "ok": true
+    },
+    {
+      "i": 48,
+      "q": "Tenho alguma despesa de educação? Qual?",
+      "expect": "curso online",
+      "answer": "Você tem uma despesa de educação registrada:\n\n- **Descrição:** curso online\n- **Valor:** R$ 75,00\n- **Data:** 12 de junho de 2026",
+      "ok": true
+    },
+    {
+      "i": 49,
+      "q": "Liste todas as minhas despesas de saúde.",
+      "expect": "farmácia + consulta",
+      "answer": "Você tem 2 despesas registradas na categoria saúde:\n\n1. **Descrição:** farmácia  \n   **Valor:** R$ 45,00  \n   **Data:** 18 de junho de 2026  \n\n2. **Descrição:** consulta médica  \n   **Valor:** R$ 180,00  \n   **Data:** 5 de junho de 2026",
+      "ok": true
+    }
+  ]
+}

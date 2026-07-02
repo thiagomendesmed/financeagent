@@ -1,0 +1,16 @@
+{
+  "name": "financeagent",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Agente financeiro conversacional — LangGraph TS + MCP (Supabase PostgREST) + Next.js",
+  "scripts": {
+    "dev:mcp": "pnpm --filter mcp_server dev",
+    "dev:web": "pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
